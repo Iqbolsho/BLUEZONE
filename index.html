@@ -1,22 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="icon" type="image/png" href="favicon.png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>BLUEZONE | 100000 in 1 by Iqbolsho</title>
-
-    <meta name="description" content="BLUEZONE — 100000 in 1. Discover games, AI tools, Minecraft launchers, drivers and more.">
+    <meta name="description" content="BLUEZONE — games, AI, drivers, Minecraft launchers and a complete Windows 11 guide.">
     <meta name="author" content="Iqbolsho">
     <meta name="robots" content="index, follow">
 
     <meta property="og:title" content="BLUEZONE | 100000 in 1">
-    <meta property="og:description" content="Games, AI, drivers and much more in one place.">
+    <meta property="og:description" content="Games, AI, Windows 11, drivers and much more in one place.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://iqbolsho.github.io/BLUEZONE/">
 
     <link rel="canonical" href="https://iqbolsho.github.io/BLUEZONE/">
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -27,34 +26,31 @@
 
     <nav>
         <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
         <a href="#games">GAMES</a>
         <a href="#ai">AI</a>
         <a href="#drivers">DRIVERS</a>
+        <a href="#windows11">WINDOWS 11</a>
     </nav>
 
     <button class="top-button" id="bottomButton">EXPLORE ↓</button>
 </header>
 
-<!-- HOME / SEARCH -->
+<!-- HOME -->
 
 <section id="home" class="hero">
     <div class="hero-content reveal">
-
         <p class="small-title">WELCOME TO THE FUTURE</p>
 
         <h1>BLUE<span>ZONE</span></h1>
-
         <h2 class="main-subtitle">100000 IN 1</h2>
 
         <p class="question">What are you interested in?</p>
 
         <div class="search-box">
-            <input
-                type="text"
-                id="searchInput"
-                placeholder="Games, AI, Driver..."
-                autocomplete="off"
-            >
+            <input type="text" id="searchInput"
+                   placeholder="Games, AI, Drivers, Windows 11..."
+                   autocomplete="off">
             <button id="searchButton">SEARCH</button>
         </div>
 
@@ -66,19 +62,30 @@
             <button data-category="games">🎮 GAMES</button>
             <button data-category="ai">🤖 AI</button>
             <button data-category="drivers">💻 DRIVERS</button>
+            <button data-category="windows11">🪟 WINDOWS 11</button>
         </div>
-
     </div>
 </section>
 
 <!-- ABOUT -->
 
-<section class="section about-section reveal">
+<section class="section about-section reveal" id="about">
+    <p class="small-title">WELCOME TO OUR WORLD</p>
     <h2>ABOUT <span>BLUEZONE</span></h2>
+
     <p>
+        BLUEZONE is your digital space for games, artificial intelligence,
+        computer drivers, technology and useful information.
+        Discover new tools, explore technology and learn something new.
         One place. Many possibilities.
-        Explore games, artificial intelligence, drivers and more.
     </p>
+
+    <div class="about-stats">
+        <div><strong>GAMES</strong><span>Gaming world</span></div>
+        <div><strong>AI</strong><span>Artificial intelligence</span></div>
+        <div><strong>PC</strong><span>Computer support</span></div>
+        <div><strong>100000 IN 1</strong><span>Explore more</span></div>
+    </div>
 </section>
 
 <!-- GAMES -->
@@ -120,7 +127,6 @@
 <!-- MINECRAFT LAUNCHERS -->
 
 <section id="launchers" class="section launchers-section">
-
     <p class="small-title reveal">MINECRAFT CORNER</p>
     <h2 class="reveal">LAUNCHERS <span>& MODS</span></h2>
 
@@ -137,27 +143,24 @@
             <div class="game-icon">🟩</div>
             <h3>TLAUNCHER</h3>
             <p>Minecraft launcher website.</p>
-            <a href="https://tlauncher.org/"
-               target="_blank" rel="noopener noreferrer"
-               class="game-btn">VISIT</a>
+            <a href="https://tlauncher.org/" target="_blank"
+               rel="noopener noreferrer" class="game-btn">VISIT</a>
         </div>
 
         <div class="card reveal">
             <div class="game-icon">⚡</div>
             <h3>LEGACY LAUNCHER</h3>
             <p>Visit the project website.</p>
-            <a href="https://llaun.ch/en"
-               target="_blank" rel="noopener noreferrer"
-               class="game-btn">VISIT</a>
+            <a href="https://llaun.ch/en" target="_blank"
+               rel="noopener noreferrer" class="game-btn">VISIT</a>
         </div>
 
         <div class="card reveal">
             <div class="game-icon">💎</div>
             <h3>PRISM LAUNCHER</h3>
             <p>Manage Minecraft instances.</p>
-            <a href="https://prismlauncher.org/"
-               target="_blank" rel="noopener noreferrer"
-               class="game-btn">VISIT</a>
+            <a href="https://prismlauncher.org/" target="_blank"
+               rel="noopener noreferrer" class="game-btn">VISIT</a>
         </div>
 
         <div class="card reveal">
@@ -173,9 +176,8 @@
             <div class="game-icon">🧩</div>
             <h3>MODRINTH</h3>
             <p>Discover Minecraft mods.</p>
-            <a href="https://modrinth.com/"
-               target="_blank" rel="noopener noreferrer"
-               class="game-btn">EXPLORE</a>
+            <a href="https://modrinth.com/" target="_blank"
+               rel="noopener noreferrer" class="game-btn">EXPLORE</a>
         </div>
 
         <div class="card reveal">
@@ -193,10 +195,8 @@
 <!-- AI -->
 
 <section id="ai" class="section ai-section">
-
     <p class="small-title reveal">ARTIFICIAL INTELLIGENCE</p>
     <h2 class="reveal">DISCOVER <span>AI</span></h2>
-
     <p class="section-description reveal">
         Powerful AI tools, all in one place.
     </p>
@@ -207,45 +207,37 @@
             <div class="game-icon">💬</div>
             <h3>CHATGPT</h3>
             <p>Ask questions and explore ideas.</p>
-            <a href="https://chatgpt.com/"
-               class="game-btn ai-button"
-               data-ai="chatgpt">OPEN AI</a>
+            <a href="https://chatgpt.com/" class="game-btn ai-button">OPEN AI</a>
         </div>
 
         <div class="card reveal">
             <div class="game-icon">🧠</div>
             <h3>CLAUDE</h3>
             <p>Explore AI from Anthropic.</p>
-            <a href="https://claude.ai/"
-               target="_blank" rel="noopener noreferrer"
-               class="game-btn">VISIT</a>
+            <a href="https://claude.ai/" target="_blank"
+               rel="noopener noreferrer" class="game-btn">VISIT</a>
         </div>
 
         <div class="card reveal">
             <div class="game-icon">✨</div>
             <h3>GEMINI</h3>
             <p>Discover Google's AI.</p>
-            <a href="https://gemini.google.com/"
-               class="game-btn ai-button"
-               data-ai="gemini">OPEN AI</a>
+            <a href="https://gemini.google.com/" class="game-btn ai-button">OPEN AI</a>
         </div>
 
         <div class="card reveal">
             <div class="game-icon">🔎</div>
             <h3>DEEPSEEK</h3>
             <p>Explore another AI assistant.</p>
-            <a href="https://chat.deepseek.com/"
-               target="_blank" rel="noopener noreferrer"
-               class="game-btn">VISIT</a>
+            <a href="https://chat.deepseek.com/" target="_blank"
+               rel="noopener noreferrer" class="game-btn">VISIT</a>
         </div>
 
         <div class="card reveal">
             <div class="game-icon">𝕏</div>
             <h3>GROK</h3>
             <p>Discover Grok AI.</p>
-            <a href="https://grok.com/"
-               class="game-btn ai-button"
-               data-ai="grok">OPEN AI</a>
+            <a href="https://grok.com/" class="game-btn ai-button">OPEN AI</a>
         </div>
 
     </div>
@@ -254,7 +246,6 @@
 <!-- DRIVERS -->
 
 <section id="drivers" class="section drivers-section">
-
     <p class="small-title reveal">PC SUPPORT CENTER</p>
     <h2 class="reveal">DEVICE <span>DRIVERS</span></h2>
 
@@ -295,9 +286,8 @@
             <div class="game-icon">🛠️</div>
             <h3>DRIVERPACK</h3>
             <p>Third-party driver service.</p>
-            <a href="https://driverpack.io/en"
-               target="_blank" rel="noopener noreferrer"
-               class="game-btn">VISIT</a>
+            <a href="https://driverpack.io/en" target="_blank"
+               rel="noopener noreferrer" class="game-btn">VISIT</a>
         </div>
 
         <div class="card reveal">
@@ -316,6 +306,301 @@
     </p>
 </section>
 
+<!-- WINDOWS 11 ENCYCLOPEDIA -->
+
+<section id="windows11" class="section windows-section">
+
+    <p class="small-title reveal">MICROSOFT OPERATING SYSTEM</p>
+    <h2 class="reveal">MICROSOFT <span>WINDOWS 11</span></h2>
+
+    <p class="section-description reveal">
+        Everything you need to know about Windows 11.
+    </p>
+
+    <div class="windows-hero reveal">
+        <div class="windows-logo">⊞</div>
+        <h3>Windows 11</h3>
+        <p>A modern operating system by Microsoft.</p>
+        <span class="windows-label">RELEASED OCTOBER 5, 2021</span>
+    </div>
+
+    <div class="windows-info-grid">
+
+        <article class="windows-info reveal">
+            <h3>01. WHAT IS WINDOWS 11?</h3>
+            <p>
+                Windows 11 is an operating system developed by Microsoft.
+                It manages computer hardware, software, files, applications
+                and connected devices. It is the successor to Windows 10.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>02. WINDOWS EDITIONS</h3>
+            <p><b>Home:</b> Everyday home and personal use.</p>
+            <p><b>Pro:</b> Additional business and management features.</p>
+            <p><b>Enterprise:</b> Advanced organization management.</p>
+            <p><b>Education:</b> Designed for educational organizations.</p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>03. SYSTEM REQUIREMENTS</h3>
+            <ul>
+                <li>Compatible 64-bit processor, 1 GHz or faster, 2 cores</li>
+                <li>4 GB RAM minimum</li>
+                <li>64 GB storage minimum</li>
+                <li>UEFI firmware with Secure Boot capability</li>
+                <li>TPM version 2.0</li>
+                <li>DirectX 12 compatible graphics card</li>
+                <li>720p display larger than 9 inches</li>
+                <li>Internet connection for setup and some features</li>
+            </ul>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>04. START MENU</h3>
+            <p>
+                The Start Menu provides access to applications, search,
+                settings, power options and recommended content.
+                You can pin apps and organize shortcuts.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>05. TASKBAR</h3>
+            <p>
+                The Taskbar contains Start, Search, pinned applications,
+                running apps and the notification area.
+                It helps you switch between programs.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>06. FILE EXPLORER</h3>
+            <p>
+                File Explorer helps you manage files and folders.
+                You can copy, move, rename, delete and search for files.
+                Modern Windows 11 versions also support tabs.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>07. SETTINGS</h3>
+            <p>
+                Settings is the main place to customize Windows.
+                It includes System, Bluetooth & devices, Network,
+                Personalization, Apps, Accounts, Privacy and Windows Update.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>08. SNAP LAYOUTS</h3>
+            <p>
+                Snap Layouts helps organize multiple open windows.
+                You can place applications side by side or arrange
+                them in different screen layouts.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>09. VIRTUAL DESKTOPS</h3>
+            <p>
+                Create separate desktops for school, work, gaming
+                or other activities. Switch between them when needed.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>10. WIDGETS</h3>
+            <p>
+                Widgets can display information such as weather,
+                news and other supported services.
+                Available content depends on region and settings.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>11. WINDOWS SECURITY</h3>
+            <p>
+                Windows Security includes Microsoft Defender Antivirus,
+                Firewall and other protection features.
+                Keep protection enabled and install security updates.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>12. WINDOWS UPDATE</h3>
+            <p>
+                Windows Update delivers security fixes, improvements
+                and supported driver updates.
+                Find it in Settings → Windows Update.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>13. GAMING</h3>
+            <p>
+                Windows 11 supports PC gaming technologies including
+                DirectX 12, Auto HDR on compatible hardware,
+                Xbox services and Game Mode.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>14. MICROSOFT STORE</h3>
+            <p>
+                Microsoft Store is a place to discover and install
+                supported applications, games and other digital content.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>15. ACCESSIBILITY</h3>
+            <p>
+                Accessibility tools include Narrator, Magnifier,
+                captions, voice access, contrast themes
+                and other helpful options.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>16. BACKUP AND RECOVERY</h3>
+            <p>
+                Windows provides backup and recovery options.
+                Windows Backup and supported recovery tools can help
+                protect files and settings.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>17. AI FEATURES</h3>
+            <p>
+                Microsoft integrates AI experiences into Windows.
+                Available features depend on the device, region,
+                language, account and Windows version.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>18. WINDOWS TERMINAL</h3>
+            <p>
+                Windows Terminal provides a modern interface for
+                Command Prompt, PowerShell and other command-line tools.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>19. BLUETOOTH & DEVICES</h3>
+            <p>
+                Connect supported wireless headphones, keyboards,
+                mice, controllers, printers and other devices.
+                Manage connections in Settings.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>20. NETWORK & INTERNET</h3>
+            <p>
+                Configure Wi-Fi, Ethernet, VPN and network settings.
+                Windows also provides tools to troubleshoot
+                common connection problems.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>21. POWER & BATTERY</h3>
+            <p>
+                Manage power modes, battery usage and screen settings.
+                Available options depend on your computer hardware.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>22. STORAGE</h3>
+            <p>
+                Storage settings help you see disk usage,
+                temporary files and storage options.
+                Storage Sense can help automatically manage space.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>23. TASK MANAGER</h3>
+            <p>
+                Task Manager shows running applications, processes,
+                CPU, memory, disk and network usage.
+                It also manages startup applications.
+            </p>
+        </article>
+
+        <article class="windows-info reveal">
+            <h3>24. WINDOWS VERSIONS</h3>
+            <p>
+                Windows 11 receives feature updates and security updates.
+                You can check your installed version by opening Settings,
+                selecting System and then About.
+            </p>
+        </article>
+
+    </div>
+
+    <div class="windows-shortcuts reveal">
+        <h3>⌨️ USEFUL KEYBOARD SHORTCUTS</h3>
+
+        <p><kbd>Win</kbd> — Open Start Menu</p>
+        <p><kbd>Win + E</kbd> — File Explorer</p>
+        <p><kbd>Win + I</kbd> — Settings</p>
+        <p><kbd>Win + D</kbd> — Show Desktop</p>
+        <p><kbd>Win + L</kbd> — Lock Computer</p>
+        <p><kbd>Win + R</kbd> — Open Run</p>
+        <p><kbd>Win + Tab</kbd> — Task View</p>
+        <p><kbd>Win + A</kbd> — Quick Settings</p>
+        <p><kbd>Win + N</kbd> — Notifications and Calendar</p>
+        <p><kbd>Win + S</kbd> — Search</p>
+        <p><kbd>Win + Shift + S</kbd> — Screenshot selection</p>
+        <p><kbd>Win + V</kbd> — Clipboard history</p>
+        <p><kbd>Win + X</kbd> — Quick Link Menu</p>
+        <p><kbd>Alt + Tab</kbd> — Switch applications</p>
+        <p><kbd>Ctrl + Shift + Esc</kbd> — Task Manager</p>
+        <p><kbd>Win + Ctrl + D</kbd> — New virtual desktop</p>
+        <p><kbd>Win + Ctrl + ← / →</kbd> — Switch desktops</p>
+    </div>
+
+    <div class="windows-links reveal">
+        <h3>OFFICIAL MICROSOFT RESOURCES</h3>
+
+        <a href="https://www.microsoft.com/windows/windows-11"
+           target="_blank" rel="noopener noreferrer">
+           Windows 11 Official Website ↗
+        </a>
+
+        <a href="https://www.microsoft.com/windows/windows-11-specifications"
+           target="_blank" rel="noopener noreferrer">
+           System Requirements ↗
+        </a>
+
+        <a href="https://support.microsoft.com/windows"
+           target="_blank" rel="noopener noreferrer">
+           Windows Support ↗
+        </a>
+
+        <a href="https://www.microsoft.com/software-download/windows11"
+           target="_blank" rel="noopener noreferrer">
+           Windows 11 Download ↗
+        </a>
+
+        <a href="https://learn.microsoft.com/windows/"
+           target="_blank" rel="noopener noreferrer">
+           Windows Developer Documentation ↗
+        </a>
+    </div>
+
+    <p class="windows-note">
+        Educational information. Features and availability may vary
+        depending on Windows edition, version, region and hardware.
+    </p>
+</section>
+
 <!-- FOOTER -->
 
 <footer id="footer">
@@ -330,16 +615,12 @@
 <div class="overlay" id="skOverlay">
     <div class="popup">
         <p class="small-title">A MESSAGE FROM BLUEZONE</p>
+        <h1>DO YOU PLAY<br><span>MINECRAFT</span><br>WITH ME?</h1>
 
-        <h1>
-            DO YOU PLAY<br>
-            <span>MINECRAFT</span><br>
-            WITH ME?
-        </h1>
-
-        <a href="https://skmedix.pl/"
-           target="_blank" rel="noopener noreferrer"
-           class="main-btn">YES, LET'S GO!</a>
+        <a href="https://skmedix.pl/" target="_blank"
+           rel="noopener noreferrer" class="main-btn">
+            YES, LET'S GO!
+        </a>
 
         <button class="close-button" id="closeSk">CLOSE</button>
     </div>
@@ -350,17 +631,12 @@
 <div class="overlay" id="aiOverlay">
     <div class="popup">
         <p class="small-title">BLUEZONE AI CENTER</p>
-
-        <h1>
-            NEED <span>AI?</span>
-        </h1>
-
+        <h1>NEED <span>AI?</span></h1>
         <p class="popup-description">
             Your AI assistant is waiting for you.
         </p>
 
-        <a id="aiContinue"
-           href="https://chatgpt.com/"
+        <a id="aiContinue" href="https://chatgpt.com/"
            target="_blank" rel="noopener noreferrer"
            class="main-btn">YES, LET'S GO!</a>
 

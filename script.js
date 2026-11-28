@@ -26,18 +26,34 @@ function searchCategory() {
 
     let destination = null;
 
-    if (
-        ["game", "games", "gaming", "minecraft", "gta", "free fire"].includes(query)
-    ) {
-        destination = "games";
-    } else if (
-        ["ai", "artificial intelligence", "chatgpt", "claude", "gemini", "grok", "deepseek"].includes(query)
-    ) {
-        destination = "ai";
-    } else if (
-        ["driver", "drivers", "nvidia", "intel", "amd", "driverpack"].includes(query)
-    ) {
-        destination = "drivers";
+    const categories = {
+        games: [
+            "game", "games", "gaming",
+            "minecraft", "gta", "free fire"
+        ],
+
+        ai: [
+            "ai", "artificial intelligence",
+            "chatgpt", "claude", "gemini",
+            "grok", "deepseek"
+        ],
+
+        drivers: [
+            "driver", "drivers",
+            "nvidia", "intel", "amd", "driverpack"
+        ],
+
+        windows11: [
+            "windows", "windows 11", "win11",
+            "microsoft", "windows 11 guide"
+        ]
+    };
+
+    for (const category in categories) {
+        if (categories[category].includes(query)) {
+            destination = category;
+            break;
+        }
     }
 
     if (destination) {
@@ -48,7 +64,9 @@ function searchCategory() {
             behavior: "smooth"
         });
     } else {
-        searchMessage.textContent = "Try: Games, AI or Driver.";
+        searchMessage.textContent =
+            "Try: Games, AI, Driver or Windows 11.";
+
         searchMessage.style.color = "#ff8585";
     }
 }
@@ -114,7 +132,11 @@ document.querySelectorAll(".ai-button").forEach(function (button) {
         event.preventDefault();
 
         aiContinue.href = button.href;
-        aiContinue.textContent = "YES, OPEN " + button.dataset.ai.toUpperCase();
+        aiContinue.textContent =
+            "YES, OPEN " + button.href
+                .replace("https://", "")
+                .split("/")[0]
+                .toUpperCase();
 
         aiOverlay.classList.add("active");
     });
@@ -129,6 +151,20 @@ document.getElementById("closeAi").addEventListener("click", function () {
 document.addEventListener("keydown", function (event) {
     if (event.key === "Escape") {
         skOverlay.classList.remove("active");
+        aiOverlay.classList.remove("active");
+    }
+});
+
+// CLOSE POPUPS BY CLICKING OUTSIDE
+
+skOverlay.addEventListener("click", function (event) {
+    if (event.target === skOverlay) {
+        skOverlay.classList.remove("active");
+    }
+});
+
+aiOverlay.addEventListener("click", function (event) {
+    if (event.target === aiOverlay) {
         aiOverlay.classList.remove("active");
     }
 });
