@@ -636,3 +636,97 @@ body.js-ready .reveal.visible {
         margin-bottom: 5px;
     }
 }
+
+/* HEROBRINE / EAGLERCRAFT FEATURE CARD */
+.herobrine-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    max-width: 680px;
+    min-height: 210px;
+    margin: 38px auto 0;
+    padding: 22px 30px;
+    overflow: hidden;
+    text-align: left;
+    text-decoration: none;
+    color: white;
+    background:
+        radial-gradient(circle at 25% 50%, #15518a88, transparent 45%),
+        linear-gradient(115deg, #0b1b32, #061020);
+    border: 1px solid #247fd0;
+    border-radius: 18px;
+    box-shadow: 0 0 28px #168cff22;
+    transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+.herobrine-card:hover {
+    transform: translateY(-7px) scale(1.015);
+    border-color: #75c5ff;
+    box-shadow: 0 0 38px #168cff66;
+}
+.herobrine-art {
+    width: 150px;
+    min-width: 120px;
+    filter: drop-shadow(0 0 18px #168cff88);
+    animation: herobrineFloat 3s ease-in-out infinite;
+}
+.herobrine-art svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.herobrine-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.herobrine-kicker {
+    color: #75c5ff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+.herobrine-copy strong {
+    font-size: clamp(27px, 5vw, 42px);
+    letter-spacing: 2px;
+    text-shadow: 0 0 18px #168cff77;
+}
+.herobrine-copy > span:nth-child(3) {
+    color: #b7d8f7;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+.herobrine-launch {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 5px;
+    padding: 10px 17px;
+    color: white;
+    background: #168cff;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+@keyframes herobrineFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-9px); }
+}
+@media (max-width: 520px) {
+    .herobrine-card {
+        gap: 12px;
+        padding: 18px 14px;
+    }
+    .herobrine-art {
+        width: 105px;
+        min-width: 95px;
+    }
+    .herobrine-kicker {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+    .herobrine-copy > span:nth-child(3) {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+}
