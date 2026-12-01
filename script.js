@@ -29,7 +29,7 @@ function searchCategory() {
     const categories = {
         games: [
             "game", "games", "gaming",
-            "minecraft", "gta", "free fire"
+            "minecraft", "gta", "free fire", "herobrine", "eaglercraft"
         ],
 
         ai: [
